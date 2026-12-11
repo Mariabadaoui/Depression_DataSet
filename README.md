@@ -1,2 +1,2 @@
 # Depression_DataSet
-The data used in this study were collected from a variety of sources where patients freely express their experiences of depression and drug treatments. These sources include: specialist health forums, medical discussion platforms (such as ‘ask-a-patient’, ‘drugs.com’, etc.)
+The data used in this study were collected from various online sources where patients freely share their experiences with depression and pharmacological treatments. These sources include specialized health forums and medical discussion platforms
